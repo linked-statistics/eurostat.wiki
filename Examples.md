@@ -1,5 +1,6 @@
-1) Electricity generated from renewable sources (1990-). Query provided by [Soren Roug](https://github.com/sorenroug)
+## 1) Electricity generated from renewable sources (1990-). Query provided by [Soren Roug](https://github.com/sorenroug)
 
+```
 	PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 	PREFIX qb: <http://purl.org/linked-data/cube#>
 	PREFIX estat: <http://eurostat.linked-statistics.org/property#>
@@ -22,10 +23,11 @@
 	sdmx-measure:obsValue ?percentage.
 	?ucountry rdfs:label ?country
 	} ORDER BY ?country ?year
+```
 
+## 2) Biotechnology patent applications to the EPO by priority year at the national level. Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
 
-2) Biotechnology patent applications to the EPO by priority year at the national level. Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
-
+```
 	PREFIX qb: <http://purl.org/linked-data/cube#>
 	PREFIX e: <http://ontologycentral.com/2009/01/eurostat/ns#>
 	PREFIX sdmx-measure: <http://purl.org/linked-data/sdmx/2009/measure#>
@@ -63,10 +65,11 @@
 	"SK") || regex(?country, "FI") || regex(?country, "SE") ||
 	regex(?country, "UK"))
 	} ORDER BY ?country
+```
 
+## 3) Annual expenditure on public and private educational institutions per pupil/student. Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
 
-3) Annual expenditure on public and private educational institutions per pupil/student. Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
-
+```
 	PREFIX qb: <http://purl.org/linked-data/cube#>
 	PREFIX e: <http://ontologycentral.com/2009/01/eurostat/ns#>
 	PREFIX sdmx-measure: <http://purl.org/linked-data/sdmx/2009/measure#>
@@ -104,11 +107,11 @@
 	"SK") || regex(?country, "FI") || regex(?country, "SE") ||
 	regex(?country, "UK"))
 	} ORDER BY ?country
+```
 
+## 4) Financial aid to students. Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
 
-4) Financial aid to students. Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
-
-
+```
 	PREFIX qb: <http://purl.org/linked-data/cube#>
 	PREFIX e: <http://ontologycentral.com/2009/01/eurostat/ns#>
 	PREFIX sdmx-measure: <http://purl.org/linked-data/sdmx/2009/measure#>
@@ -146,10 +149,11 @@
 	"SK") || regex(?country, "FI") || regex(?country, "SE") ||
 	regex(?country, "UK"))
 	} ORDER BY ?country
+```
 
-5) Economically active population by sex and age, at NUTS levels 1, 2 and 3. Since this data had several values for one country e.g., AT1, AT11 etc., for Austria, had to replace FILTER to match exact country codes. Also sex was taken as total. Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
+## 5) Economically active population by sex and age, at NUTS levels 1, 2 and 3. Since this data had several values for one country e.g., AT1, AT11 etc., for Austria, had to replace FILTER to match exact country codes. Also sex was taken as total. Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
 
-
+```
 	PREFIX qb: <http://purl.org/linked-data/cube#>
 	PREFIX e: <http://ontologycentral.com/2009/01/eurostat/ns#>
 	PREFIX sdmx-measure: <http://purl.org/linked-data/sdmx/2009/measure#>
@@ -205,11 +209,11 @@
 	(?country=<http://eurostat.linked-statistics.org/dic/geo#UK>) ||
 	(?country=<http://eurostat.linked-statistics.org/dic/geo#NL>))
 	} ORDER BY ?country ?year
+```
 
-6) Research and development personnel, by sectors of performance head count (% of the labour force). Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
+## 6) Research and development personnel, by sectors of performance head count (% of the labour force). Query example provided by [Amrapali](http://bis.informatik.uni-leipzig.de/AmrapaliZaveri)
 
-
-
+```
 	PREFIX qb: <http://purl.org/linked-data/cube#>
 	PREFIX e: <http://ontologycentral.com/2009/01/eurostat/ns#>
 	PREFIX sdmx-measure: <http://purl.org/linked-data/sdmx/2009/measure#>
@@ -247,3 +251,5 @@
 	"SK") || regex(?country, "FI") || regex(?country, "SE") ||
 	regex(?country, "UK"))
 	} ORDER BY ?country ?year
+```
+
