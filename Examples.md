@@ -47,9 +47,48 @@ WHERE
 	ns:geo ?country;
 	ns:unit ?unit;
 	dimension:timePeriod ?year.
-	FILTER ((?year="1999-01-01"^^xsd:date) || (?year="2000-01-01"^^xsd:date) 	|| (?year="2001-01-01"^^xsd:date) || (?year="2002-01-01"^^xsd:date) 	||(?year="2003-01-01"^^xsd:date) 	|| (?year="2004-01-01"^^xsd:date) || (?year="2005-01-01"^^xsd:date) || (?year="2006-01-01"^^xsd:date) || (?year="2007-01-01"^^xsd:date) || (?year="2008-01-01"^^xsd:date) || (?year="2009-01-01"^^xsd:date))
+	FILTER (
+		(?year="1999-01-01"^^xsd:date) || 
+		(?year="2000-01-01"^^xsd:date) || 
+		(?year="2001-01-01"^^xsd:date) || 
+		(?year="2002-01-01"^^xsd:date) ||
+		(?year="2003-01-01"^^xsd:date) || 
+		(?year="2004-01-01"^^xsd:date) || 
+		(?year="2005-01-01"^^xsd:date) || 
+		(?year="2006-01-01"^^xsd:date) || 
+		(?year="2007-01-01"^^xsd:date) ||
+		(?year="2008-01-01"^^xsd:date) || 
+		(?year="2009-01-01"^^xsd:date)
+	)
 	FILTER (REGEX(?unit, "MIO_ACT"))
-	FILTER (REGEX(?country, "AT") || REGEX(?country, "BE")  ||	REGEX(?country, "BG") || REGEX(?country, "CZ") || REGEX(?country, "DK") || REGEX(?country, "DE") || REGEX(?country, "EE") || REGEX(?country,"IE") || REGEX(?country, "EL") || REGEX(?country, "ES") || REGEX(?country, "FR") || REGEX(?country, "IT") || REGEX(?country, "CY") || REGEX(?country, "LV") || REGEX(?country, "LT")  || REGEX(?country, "LU") || REGEX(?country, "HU") || REGEX(?country, "MT") || REGEX(?country, "NL") || REGEX(?country, "PL") || REGEX(?country, "PT") || REGEX(?country, "RO") || REGEX(?country, "SI") || REGEX(?country, "SK") || REGEX(?country, "FI") || REGEX(?country, "SE") || REGEX(?country, "UK"))
+	FILTER (
+		REGEX(?country, "AT") || 
+		REGEX(?country, "BE")  ||	
+		REGEX(?country, "BG") || 
+		REGEX(?country, "CZ") || 
+		REGEX(?country, "DK") || 
+		REGEX(?country, "DE") || 
+		REGEX(?country, "EE") || 
+		REGEX(?country,"IE") || 
+		REGEX(?country, "EL") || 
+		REGEX(?country, "ES") || 
+		REGEX(?country, "FR") || 
+		REGEX(?country, "IT") || 
+		REGEX(?country, "CY") || 
+		REGEX(?country, "LV") || 
+		REGEX(?country, "LT")  || 
+		REGEX(?country, "LU") || 
+		REGEX(?country, "HU") || 
+		REGEX(?country, "MT") || 
+		REGEX(?country, "NL") || 
+		REGEX(?country, "PL") || 
+		REGEX(?country, "PT") || 
+		REGEX(?country, "RO") || 
+		REGEX(?country, "SI") || 
+		REGEX(?country, "SK") || 
+		REGEX(?country, "FI") || 
+		REGEX(?country, "SE") || 
+		REGEX(?country, "UK"))
 } 
 ORDER BY ?country
 ```
@@ -76,9 +115,49 @@ WHERE
 	ns:geo ?country;
 	ns:indic_ed ?unit;
 	dimension:timePeriod ?year.
-	FILTER ((?year="1999-01-01"^^xsd:date) || (?year="2000-01-01"^^xsd:date) || (?year="2001-01-01"^^xsd:date) || (?year="2002-01-01"^^xsd:date) || (?year="2003-01-01"^^xsd:date) || (?year="2004-01-01"^^xsd:date) || 	(?year="2005-01-01"^^xsd:date) || (?year="2006-01-01"^^xsd:date) ||	(?year="2007-01-01"^^xsd:date) || (?year="2008-01-01"^^xsd:date) || 	(?year="2009-01-01"^^xsd:date))
+	FILTER (
+		(?year="1999-01-01"^^xsd:date) || 
+		(?year="2000-01-01"^^xsd:date) || 
+		(?year="2001-01-01"^^xsd:date) || 
+		(?year="2002-01-01"^^xsd:date) || 
+		(?year="2003-01-01"^^xsd:date) || 
+		(?year="2004-01-01"^^xsd:date) || 	
+		(?year="2005-01-01"^^xsd:date) || 
+		(?year="2006-01-01"^^xsd:date) ||	
+		(?year="2007-01-01"^^xsd:date) || 
+		(?year="2008-01-01"^^xsd:date) || 
+		(?year="2009-01-01"^^xsd:date)
+	)
 	FILTER REGEX(?unit, "FT01_1")
-	FILTER (REGEX(?country, "AT") || REGEX(?country, "BE")  ||	REGEX(?country, "BG") || REGEX(?country, "CZ") || REGEX(?country, "DK") || REGEX(?country, "DE") || REGEX(?country, "EE") || REGEX(?country, "IE") || REGEX(?country, "EL") || REGEX(?country, "ES") || REGEX(?country, "FR") || REGEX(?country, "IT") || REGEX(?country, "CY") || REGEX(?country, "LV") || REGEX(?country, "LT")  || REGEX(?country, "LU") || REGEX(?country, "HU") || REGEX(?country, "MT") || REGEX(?country, "NL") || REGEX(?country, "PL") || REGEX(?country, "PT") || REGEX(?country, "RO") || REGEX(?country, "SI") || REGEX(?country, "SK") || REGEX(?country, "FI") || REGEX(?country, "SE") || REGEX(?country, "UK"))
+	FILTER (
+		REGEX(?country, "AT") || 
+		REGEX(?country, "BE")  ||	
+		REGEX(?country, "BG") || 
+		REGEX(?country, "CZ") || 
+		REGEX(?country, "DK") || 
+		REGEX(?country, "DE") || 
+		REGEX(?country, "EE") || 
+		REGEX(?country, "IE") || 
+		REGEX(?country, "EL") || 
+		REGEX(?country, "ES") || 
+		REGEX(?country, "FR") || 
+		REGEX(?country, "IT") || 
+		REGEX(?country, "CY") || 
+		REGEX(?country, "LV") || 
+		REGEX(?country, "LT")  || 
+		REGEX(?country, "LU") || 
+		REGEX(?country, "HU") || 
+		REGEX(?country, "MT") || 
+		REGEX(?country, "NL") || 
+		REGEX(?country, "PL") || 
+		REGEX(?country, "PT") || 
+		REGEX(?country, "RO") || 
+		REGEX(?country, "SI") || 
+		REGEX(?country, "SK") || 
+		REGEX(?country, "FI") || 
+		REGEX(?country, "SE") || 
+		REGEX(?country, "UK")
+	)
 } 
 ORDER BY ?country
 ```
@@ -105,9 +184,49 @@ WHERE
 	ns:geo ?country;
 	ns:indic_ed ?unit;
 	dimension:timePeriod ?year.
-	FILTER ((?year="1999-01-01"^^xsd:date) || (?year="2000-01-01"^^xsd:date)	|| (?year="2001-01-01"^^xsd:date) || (?year="2002-01-01"^^xsd:date) || (?year="2003-01-01"^^xsd:date) || (?year="2004-01-01"^^xsd:date) ||	(?year="2005-01-01"^^xsd:date) || (?year="2006-01-01"^^xsd:date) || (?year="2007-01-01"^^xsd:date) || (?year="2008-01-01"^^xsd:date) ||	(?year="2009-01-01"^^xsd:date))
+	FILTER (
+		(?year="1999-01-01"^^xsd:date) || 
+		(?year="2000-01-01"^^xsd:date) || 
+		(?year="2001-01-01"^^xsd:date) || 
+		(?year="2002-01-01"^^xsd:date) || 
+		(?year="2003-01-01"^^xsd:date) || 
+		(?year="2004-01-01"^^xsd:date) ||	
+		(?year="2005-01-01"^^xsd:date) || 
+		(?year="2006-01-01"^^xsd:date) || 
+		(?year="2007-01-01"^^xsd:date) || 
+		(?year="2008-01-01"^^xsd:date) ||	
+		(?year="2009-01-01"^^xsd:date)
+	)
 	FILTER REGEX(?unit, "FD01_1")
-	FILTER (REGEX(?country, "AT") || REGEX(?country, "BE")  ||	REGEX(?country, "BG") || REGEX(?country, "CZ") || REGEX(?country, "DK") || REGEX(?country, "DE") || REGEX(?country, "EE") || REGEX(?country, "IE") || REGEX(?country, "EL") || REGEX(?country, "ES") || REGEX(?country, "FR") || REGEX(?country, "IT") || REGEX(?country, "CY") || REGEX(?country, "LV") || REGEX(?country, "LT")  || REGEX(?country, "LU") || REGEX(?country, "HU") || REGEX(?country, "MT") || REGEX(?country, "NL") || REGEX(?country, "PL") || REGEX(?country, "PT") || REGEX(?country, "RO") || REGEX(?country, "SI") || REGEX(?country, "SK") || REGEX(?country, "FI") || REGEX(?country, "SE") || REGEX(?country, "UK"))
+	FILTER (
+		REGEX(?country, "AT") || 
+		REGEX(?country, "BE") ||	
+		REGEX(?country, "BG") || 
+		REGEX(?country, "CZ") || 
+		REGEX(?country, "DK") || 
+		REGEX(?country, "DE") || 
+		REGEX(?country, "EE") || 
+		REGEX(?country, "IE") || 
+		REGEX(?country, "EL") || 
+		REGEX(?country, "ES") || 
+		REGEX(?country, "FR") || 
+		REGEX(?country, "IT") || 
+		REGEX(?country, "CY") || 
+		REGEX(?country, "LV") || 
+		REGEX(?country, "LT")  || 
+		REGEX(?country, "LU") || 
+		REGEX(?country, "HU") || 
+		REGEX(?country, "MT") || 
+		REGEX(?country, "NL") || 
+		REGEX(?country, "PL") || 
+		REGEX(?country, "PT") || 
+		REGEX(?country, "RO") || 
+		REGEX(?country, "SI") || 
+		REGEX(?country, "SK") || 
+		REGEX(?country, "FI") || 
+		REGEX(?country, "SE") || 
+		REGEX(?country, "UK")
+	)
 } 
 ORDER BY ?country
 ```
@@ -137,7 +256,19 @@ WHERE
 	dimension:timePeriod ?year.
 	FILTER REGEX(?age, "Y15-24")
 	FILTER REGEX(?sex, "T")
-	FILTER ((?year="1999-01-01"^^xsd:date) || (?year="2000-01-01"^^xsd:date) 	|| (?year="2001-01-01"^^xsd:date) || (?year="2002-01-01"^^xsd:date) || (?year="2003-01-01"^^xsd:date) || (?year="2004-01-01"^^xsd:date) || 	(?year="2005-01-01"^^xsd:date) || (?year="2006-01-01"^^xsd:date) || 	(?year="2007-01-01"^^xsd:date) || (?year="2008-01-01"^^xsd:date) || 	(?year="2009-01-01"^^xsd:date))
+	FILTER (
+		(?year="1999-01-01"^^xsd:date) || 
+		(?year="2000-01-01"^^xsd:date) || 
+		(?year="2001-01-01"^^xsd:date) || 
+		(?year="2002-01-01"^^xsd:date) || 
+		(?year="2003-01-01"^^xsd:date) || 
+		(?year="2004-01-01"^^xsd:date) ||  
+		(?year="2005-01-01"^^xsd:date) || 
+		(?year="2006-01-01"^^xsd:date) || 	
+		(?year="2007-01-01"^^xsd:date) || 
+		(?year="2008-01-01"^^xsd:date) || 	
+		(?year="2009-01-01"^^xsd:date)
+	)
 	FILTER ((?country=<http://eurostat.linked-statistics.org/dic/geo#AT>) ||
 	(?country=<http://eurostat.linked-statistics.org/dic/geo#BG>) ||
 	(?country=<http://eurostat.linked-statistics.org/dic/geo#BE>) ||
@@ -191,9 +322,49 @@ WHERE
 	ns:geo ?country;
 	ns:sectperf ?unit;
 	dimension:timePeriod ?year.
-	FILTER ((?year="1999-01-01"^^xsd:date) || (?year="2000-01-01"^^xsd:date)	|| (?year="2001-01-01"^^xsd:date) || (?year="2002-01-01"^^xsd:date) || (?year="2003-01-01"^^xsd:date) || (?year="2004-01-01"^^xsd:date) ||	(?year="2005-01-01"^^xsd:date) || (?year="2006-01-01"^^xsd:date) ||	(?year="2007-01-01"^^xsd:date) || (?year="2008-01-01"^^xsd:date) ||	(?year="2009-01-01"^^xsd:date))
+	FILTER (
+		(?year="1999-01-01"^^xsd:date) || 
+		(?year="2000-01-01"^^xsd:date) || 
+		(?year="2001-01-01"^^xsd:date) || 
+		(?year="2002-01-01"^^xsd:date) || 
+		(?year="2003-01-01"^^xsd:date) || 
+		(?year="2004-01-01"^^xsd:date) ||	
+		(?year="2005-01-01"^^xsd:date) || 
+		(?year="2006-01-01"^^xsd:date) ||	
+		(?year="2007-01-01"^^xsd:date) || 
+		(?year="2008-01-01"^^xsd:date) ||	
+		(?year="2009-01-01"^^xsd:date)
+	)
 	FILTER REGEX(?unit, "TOTAL")
-	FILTER (REGEX(?country, "AT") || REGEX(?country, "BE")  ||	REGEX(?country, "BG") || REGEX(?country, "CZ") || REGEX(?country, "DK") || REGEX(?country, "DE") || REGEX(?country, "EE") || REGEX(?country, "IE") || REGEX(?country, "EL") || REGEX(?country, "ES") || REGEX(?country, "FR") || REGEX(?country, "IT") || REGEX(?country, "CY") || REGEX(?country, "LV") || REGEX(?country, "LT")  || REGEX(?country, "LU") || REGEX(?country, "HU") || REGEX(?country, "MT") || REGEX(?country, "NL") || REGEX(?country, "PL") || REGEX(?country, "PT") || REGEX(?country, "RO") || REGEX(?country, "SI") || REGEX(?country, "SK") || REGEX(?country, "FI") || REGEX(?country, "SE") || REGEX(?country, "UK"))
+	FILTER (
+		REGEX(?country, "AT") || 
+		REGEX(?country, "BE")  ||	
+		REGEX(?country, "BG") || 
+		REGEX(?country, "CZ") || 
+		REGEX(?country, "DK") || 
+		REGEX(?country, "DE") || 
+		REGEX(?country, "EE") || 
+		REGEX(?country, "IE") || 
+		REGEX(?country, "EL") || 
+		REGEX(?country, "ES") || 
+		REGEX(?country, "FR") || 
+		REGEX(?country, "IT") || 
+		REGEX(?country, "CY") || 
+		REGEX(?country, "LV") || 
+		REGEX(?country, "LT")  || 
+		REGEX(?country, "LU") || 
+		REGEX(?country, "HU") || 
+		REGEX(?country, "MT") || 
+		REGEX(?country, "NL") || 
+		REGEX(?country, "PL") || 
+		REGEX(?country, "PT") || 
+		REGEX(?country, "RO") || 
+		REGEX(?country, "SI") || 
+		REGEX(?country, "SK") || 
+		REGEX(?country, "FI") || 
+		REGEX(?country, "SE") || 
+		REGEX(?country, "UK")
+	)
 } 
 ORDER BY ?country ?year
 ```
